@@ -104,12 +104,12 @@ module arm() {
 }
 
 module biarm() {
-    arm()
+    arm();
     scale([1,-1,1]) arm();
 }
 
 module fourarm() {
-    biarm()
+    biarm();
     scale([-1,1,1]) biarm();
 }
 
@@ -146,12 +146,12 @@ module arm() {
 }
 
 module biarm() {
-    arm()
+    arm();
     scale([1,-1,1]) arm();
 }
 
 module fourarm() {
-    biarm()
+    biarm();
     scale([-1,1,1]) biarm();
 }
 
@@ -189,12 +189,12 @@ module arm() {
 }
 
 module biarm() {
-    arm()
+    arm();
     scale([1,-1,1]) arm();
 }
 
 module fourarm() {
-    biarm()
+    biarm();
     scale([-1,1,1]) biarm();
 }
 
@@ -235,12 +235,12 @@ module arm() {
 }
 
 module biarm() {
-    arm()
+    arm();
     scale([1,-1,1]) arm();
 }
 
 module fourarm() {
-    biarm()
+    biarm();
     scale([-1,1,1]) biarm();
 }
 
@@ -292,12 +292,12 @@ module arm() {
 }
 
 module biarm() {
-    arm()
+    arm();
     scale([1,-1,1]) arm();
 }
 
 module fourarm() {
-    biarm()
+    biarm();
     scale([-1,1,1]) biarm();
 }
 
@@ -351,12 +351,12 @@ module arm() {
 }
 
 module biarm() {
-    arm()
+    arm();
     scale([1,-1,1]) arm();
 }
 
 module fourarm() {
-    biarm()
+    biarm();
     scale([-1,1,1]) biarm();
 }
 
