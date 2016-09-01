@@ -77,7 +77,7 @@ module arm() {
 }
 
 module biarm() {
-    arm()
+    arm();
     scale([1,-1,1]) arm();
 }
 
