@@ -52,7 +52,7 @@ Rhinocerous - no free version, but there is a 30d trial, most similar to Blender
 * Scripting language is not something I recognize from another context.
 
 ```
-# Example snowflake.scad
+// Example snowflake.scad
 h=2.5;
 
 for (i=[0:5]) {
